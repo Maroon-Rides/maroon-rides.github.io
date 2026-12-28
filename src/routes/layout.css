@@ -22,9 +22,9 @@
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
 
-  --brand: #912c34;
+  --brand: #5c0a14;
   --brand-foreground: oklch(0.985 0 0);
-  --brand-text: #912c34;
+  --brand-text: #5c0a14;
 }
 
 .dark {
