@@ -22,9 +22,16 @@
   --input: oklch(0.922 0 0);
   --ring: oklch(0.708 0 0);
 
-  --brand: #912c34;
+  --brand: #5c0a14;
   --brand-foreground: oklch(0.985 0 0);
-  --brand-text: #912c34;
+  --brand-text: #5c0a14;
+
+  --tint-hero: #faf7f6;
+  --tint-brand: #f3ecec;
+  --tint-sky: #addaff;
+  --tint-rose: #ffdbd4;
+  --tint-slate: #333740;
+  --tint-notice: #ffe46e;
 }
 
 .dark {
@@ -48,6 +55,13 @@
   --brand: #a3333d;
   --brand-foreground: oklch(0.985 0 0);
   --brand-text: #e38a91;
+
+  --tint-hero: #141214;
+  --tint-brand: #251b1d;
+  --tint-sky: #173449;
+  --tint-rose: #43262a;
+  --tint-slate: #25282f;
+  --tint-notice: #ffe46e;
 }
 
 @theme inline {
@@ -75,6 +89,13 @@
   --color-brand: var(--brand);
   --color-brand-foreground: var(--brand-foreground);
   --color-brand-text: var(--brand-text);
+  --color-brand-deep: #5c0a14;
+  --color-tint-hero: var(--tint-hero);
+  --color-tint-brand: var(--tint-brand);
+  --color-tint-sky: var(--tint-sky);
+  --color-tint-rose: var(--tint-rose);
+  --color-tint-slate: var(--tint-slate);
+  --color-tint-notice: var(--tint-notice);
 }
 
 @layer base {

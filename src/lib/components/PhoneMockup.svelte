@@ -5,12 +5,13 @@
     lightSrc: string;
     darkSrc: string;
     alt: string;
-    width: number;
-    height: number;
+    loading?: 'eager' | 'lazy';
     class?: string;
   };
 
-  let { lightSrc, darkSrc, alt, width, height, class: className }: Props = $props();
+  let { lightSrc, darkSrc, alt, loading = 'lazy', class: className }: Props = $props();
+
+  const SCREEN = { width: 786, height: 1704 };
 
   const SIDE_BUTTONS = [
     { side: 'left', top: '17%', height: '4.5%' },
@@ -39,15 +40,15 @@
       <img
         src={lightSrc}
         {alt}
-        {width}
-        {height}
+        {loading}
+        {...SCREEN}
         class="absolute inset-0 size-full object-cover object-top dark:hidden"
       />
       <img
         src={darkSrc}
         {alt}
-        {width}
-        {height}
+        {loading}
+        {...SCREEN}
         class="absolute inset-0 hidden size-full object-cover object-top dark:block"
       />
 
