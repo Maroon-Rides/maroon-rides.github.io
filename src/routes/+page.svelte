@@ -68,16 +68,26 @@
     </div>
 
     <div
-      class="-mb-16 flex h-[400px] items-start justify-center overflow-hidden px-4 pt-1 sm:-mb-24 sm:h-[480px] lg:mb-0 lg:h-auto lg:justify-end lg:overflow-visible lg:p-0"
+      class="-mb-16 flex h-[350px] items-start justify-center overflow-hidden px-4 pt-1 sm:-mb-24 sm:h-[480px] lg:mb-0 lg:h-auto lg:justify-end lg:overflow-visible lg:p-0"
     >
-      <PhoneMockup
-        lightSrc="/images/app-light.webp"
-        darkSrc="/images/app-dark.webp"
-        alt="Maroon Rides showing campus bus routes on a map with a list of routes below"
-        width={786}
-        height={1704}
-        class="w-[260px] sm:w-[300px]"
-      />
+      <div class="relative w-full max-w-[350px] sm:max-w-[500px]">
+        <PhoneMockup
+          lightSrc="/images/app-light.webp"
+          darkSrc="/images/app-dark.webp"
+          alt="Maroon Rides showing campus bus routes on a map with a list of routes below"
+          width={786}
+          height={1704}
+          class="absolute top-[4%] right-[5%] w-[52%] rotate-7"
+        />
+        <PhoneMockup
+          lightSrc="/images/route-light.webp"
+          darkSrc="/images/route-dark.webp"
+          alt="Maroon Rides showing one bus route on a map with its stops below"
+          width={786}
+          height={1708}
+          class="mt-[16%] ml-[5%] w-[52%] -rotate-6"
+        />
+      </div>
     </div>
   </div>
 </section>
