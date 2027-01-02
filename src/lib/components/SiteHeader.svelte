@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import ThemeToggle from '#lib/components/ThemeToggle.svelte';
   import { Button } from '#lib/components/ui/button/index.ts';
   import { SITE_NAME, WEB_APP_URL } from '#lib/site.ts';
@@ -15,13 +16,7 @@
 <header class="sticky top-0 z-40 border-b bg-background/85 backdrop-blur-md">
   <div class="mx-auto flex h-14 max-w-6xl items-center gap-6 px-4 sm:px-6">
     <a href="/" class="flex items-center gap-2.5 font-semibold tracking-tight">
-      <img
-        src="/images/icon.png"
-        alt=""
-        class="size-7 rounded-[7px] border"
-        width="28"
-        height="28"
-      />
+      <Logo class="h-7" />
       {SITE_NAME}
     </a>
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import {
     APP_STORE_URL,
     CONTACT_EMAIL,
@@ -45,13 +46,7 @@
   <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 sm:py-16 md:grid-cols-[1fr_auto]">
     <div class="max-w-xs">
       <a href="/" class="flex items-center gap-2.5 font-semibold tracking-tight">
-        <img
-          src="/images/icon.png"
-          alt=""
-          class="size-7 rounded-[7px] border"
-          width="28"
-          height="28"
-        />
+        <Logo class="h-7" />
         {SITE_NAME}
       </a>
       <p class="mt-3 text-sm text-muted-foreground">Made by Aggies in College Station, TX.</p>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Logo from '#lib/components/Logo.svelte';
   import PhoneMockup from '#lib/components/PhoneMockup.svelte';
   import Seo from '#lib/components/Seo.svelte';
   import StoreBadges from '#lib/components/StoreBadges.svelte';
@@ -39,13 +40,7 @@
     class="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-[1.15fr_1fr] lg:gap-16"
   >
     <div>
-      <img
-        src="/images/icon.png"
-        alt=""
-        class="size-14 rounded-[12px] border shadow-sm sm:size-16 sm:rounded-[14px]"
-        width="64"
-        height="64"
-      />
+      <Logo class="h-16 sm:h-20" />
       <h1
         class="mt-6 text-5xl leading-[1.05] font-semibold tracking-[-0.03em] text-balance sm:mt-8 sm:text-6xl"
       >
